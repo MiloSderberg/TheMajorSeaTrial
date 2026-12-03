@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 2790565111927565931}
   m_Layer: 0
   m_Name: Enemy 1
-  m_TagString: Untagged
+  m_TagString: Hostile
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -146,6 +146,7 @@ MonoBehaviour:
   spinSpeed: 15
   bullet: {fileID: 0}
   bulletVelocity: 5
+  fireEffects: []
   fireFrom: {fileID: 7175387285228105714}
   fireRate: 2
   rotOffset: 90

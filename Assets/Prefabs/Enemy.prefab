@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: -2258541206148433678}
   m_Layer: 0
   m_Name: Enemy
-  m_TagString: Untagged
+  m_TagString: Hostile
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -238,6 +238,14 @@ PrefabInstance:
     - target: {fileID: -2253911629886400664, guid: 99eb0716ed5f5eb449f729aba9f26381, type: 3}
       propertyPath: m_Name
       value: Ginger bred man monster
+      objectReference: {fileID: 0}
+    - target: {fileID: -2253911629886400664, guid: 99eb0716ed5f5eb449f729aba9f26381, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -2253911629886400664, guid: 99eb0716ed5f5eb449f729aba9f26381, type: 3}
+      propertyPath: m_TagString
+      value: Untagged
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: 99eb0716ed5f5eb449f729aba9f26381, type: 3}
       propertyPath: m_LocalScale.x
