@@ -7,6 +7,13 @@ public class MissileSwarm : SpecialAttacks
     [SerializeField] int ammount;
     GameObject[] enemies;
     [SerializeField] float attackLength;
+    float attackTimer;
+
+    void Update()
+    {
+        Cancel();
+        fireTimer -= Time.deltaTime;
+    }
 
     void Refresh()
     {
@@ -16,7 +23,8 @@ public class MissileSwarm : SpecialAttacks
     public override void Fire()
     {
         Refresh();
-        InvokeRepeating(nameof(SpawnMissiles), attackLength, attackLength / ammount);
+        InvokeRepeating(nameof(SpawnMissiles), 0, attackLength / ammount);
+        attackTimer = attackLength;
     }
 
     void SpawnMissiles()
@@ -28,10 +36,24 @@ public class MissileSwarm : SpecialAttacks
         if (enemies.Length > 0)
         {
             GameObject e = enemies[enemies.Length - 1];
-            GameObject spawnedMissile = Instantiate(missile, fireFrom.transform.position, Quaternion.LookRotation(Vector3.forward, (transform.position - e.transform.position).normalized));
-            Missile m = spawnedMissile.GetComponent<Missile>();
-            m.target = e.transform;
-            enemies = enemies[..^1];
+            if (e != null)
+            {
+                GameObject spawnedMissile = Instantiate(missile, fireFrom.transform.position, Quaternion.LookRotation(Vector3.forward, (fireFrom.transform.position - e.transform.position).normalized));
+                Missile m = spawnedMissile.GetComponent<Missile>();
+                m.target = e.transform;
+                enemies = enemies[..^1];
+            }
+        }
+    }
+    void Cancel()
+    {
+        if (attackTimer > 0)
+        {
+            attackTimer -= Time.deltaTime;
+        }
+        else
+        {
+            CancelInvoke();
         }
     }
 }

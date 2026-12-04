@@ -21,6 +21,7 @@ public class Hostile : MonoBehaviour
 
     public bool spin;
     public float spinSpeed;
+    float spinRand;
 
     [Header("Attacks")]
     public GameObject bullet;
@@ -62,6 +63,7 @@ public class Hostile : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         zigzagRand = Random.Range(0f, 6.28f);
         backForthRand = Random.Range(0f, 6.28f);
+        spinRand = Random.Range(0f, 6.28f);
         fireRate = fireRate + Random.Range(0f, .1f * fireRate);
         if (spin == false) spinSpeed = 0;
         currentHealth = health;
@@ -161,7 +163,7 @@ public class Hostile : MonoBehaviour
         }
         if (spin)
         {
-            transform.rotation = Quaternion.AngleAxis((Time.time * spinSpeed) + Random.Range(0f, 6.28f), Vector3.forward);
+            transform.rotation = Quaternion.AngleAxis((Time.time * spinSpeed) + spinRand, Vector3.forward);
         }
     }
     void ZigZag()

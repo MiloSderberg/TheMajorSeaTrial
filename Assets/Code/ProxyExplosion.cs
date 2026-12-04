@@ -4,8 +4,7 @@ public class ProxyExplosion : MonoBehaviour
 {
     [SerializeField] GameObject explosion;
     [SerializeField] float dist;
-    [HideInInspector] public Transform target;
-    [HideInInspector] public GameObject parent;
+    public Transform target;
 
     // Update is called once per frame
     void Update()
@@ -14,7 +13,6 @@ public class ProxyExplosion : MonoBehaviour
         {
             Instantiate(explosion, transform);
             Destroy(gameObject);
-            Destroy(parent);
         }
     }
 }

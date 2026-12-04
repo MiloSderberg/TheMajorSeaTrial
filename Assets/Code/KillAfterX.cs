@@ -3,12 +3,17 @@ using UnityEngine;
 public class KillAfterX : MonoBehaviour
 {
     public float time;
+    float timer;
 
+    private void Start()
+    {
+        timer = time;
+    }
     // Update is called once per frame
     void Update()
     {
-        time -= Time.deltaTime;
-        if (time <= 0)
+        timer -= Time.deltaTime;
+        if (timer <= 0)
         {
             Destroy(gameObject);
         }
