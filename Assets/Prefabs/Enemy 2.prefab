@@ -45,7 +45,7 @@ SpriteRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5843732670511169916}
-  m_Enabled: 0
+  m_Enabled: 1
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -241,19 +241,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: d3edb93c624822a439699b4ba8c223e5, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1.6571159
+      value: 2.314023
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: d3edb93c624822a439699b4ba8c223e5, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.6973332
+      value: 2.324812
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: d3edb93c624822a439699b4ba8c223e5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.0085
+      value: 0.0128
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: d3edb93c624822a439699b4ba8c223e5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.5198
+      value: -0.7302
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: d3edb93c624822a439699b4ba8c223e5, type: 3}
       propertyPath: m_LocalPosition.z
