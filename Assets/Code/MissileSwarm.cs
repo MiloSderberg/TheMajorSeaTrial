@@ -4,8 +4,7 @@ using UnityEngine;
 public class MissileSwarm : SpecialAttacks
 {
     [SerializeField] GameObject missile;
-    [SerializeField] int ammount;
-    GameObject[] enemies;
+
     [SerializeField] float attackLength;
     float attackTimer;
 
@@ -13,11 +12,6 @@ public class MissileSwarm : SpecialAttacks
     {
         Cancel();
         fireTimer -= Time.deltaTime;
-    }
-
-    void Refresh()
-    {
-        enemies = GameObject.FindGameObjectsWithTag("Hostile");
     }
 
     public override void Fire()

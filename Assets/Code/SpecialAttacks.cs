@@ -6,6 +6,8 @@ public class SpecialAttacks : MonoBehaviour
     public Transform fireFrom;
     [SerializeField] float fireRate;
     protected float fireTimer;
+    [SerializeField] protected int ammount;
+    protected GameObject[] enemies;
 
     // Update is called once per frame
     void Update()
@@ -14,6 +16,10 @@ public class SpecialAttacks : MonoBehaviour
         {
             fireTimer -= Time.deltaTime;
         }
+    }
+    protected void Refresh()
+    {
+        enemies = GameObject.FindGameObjectsWithTag("Hostile");
     }
 
     void OnSpecialAttack(InputValue value)

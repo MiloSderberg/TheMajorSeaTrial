@@ -6,26 +6,26 @@ public class Player : MonoBehaviour
 {
     [Header("Movement")]
     float maxSpeed;
-    public float acceleration;
-    public float friction;
-    public float maxRot;
+    [SerializeField] float acceleration;
+    [SerializeField] float friction;
+    [SerializeField] float maxRot;
     float rot;
     Vector2 v;
     Rigidbody2D rb;
 
     [Header("Attacks")]
-    public Weapons[] weapons;
+    [SerializeField] Weapons[] weapons;
     Camera cam;
     float a;
     InputAction attack;
 
     [Header("Health")]
-    public GameObject[] healths;
-    public int health;
+    [SerializeField] GameObject[] healths;
+    [SerializeField] int health;
     int currentHealth;
-    public float iFrames;
+    [SerializeField] float iFrames;
     float iTime;
-    public GameObject[] hurtEffects;
+    [SerializeField] GameObject[] hurtEffects;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
