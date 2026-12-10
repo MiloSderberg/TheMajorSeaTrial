@@ -45,7 +45,7 @@ SpriteRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5843732670511169916}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -239,21 +239,25 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pufferfish
       objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: d3edb93c624822a439699b4ba8c223e5, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: d3edb93c624822a439699b4ba8c223e5, type: 3}
       propertyPath: m_LocalScale.x
-      value: 2.314023
+      value: 2.5006783
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: d3edb93c624822a439699b4ba8c223e5, type: 3}
       propertyPath: m_LocalScale.y
-      value: 2.324812
+      value: 2.4738731
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: d3edb93c624822a439699b4ba8c223e5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.0128
+      value: -0.0126
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: d3edb93c624822a439699b4ba8c223e5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.7302
+      value: -0.7637
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: d3edb93c624822a439699b4ba8c223e5, type: 3}
       propertyPath: m_LocalPosition.z
