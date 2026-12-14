@@ -106,10 +106,7 @@ public class Hostile : MonoBehaviour
 
     void Timers()
     {
-        if (iTime >= 0)
-        {
-            iTime -= Time.deltaTime;
-        }
+        iTime -= Time.deltaTime;
         if (waitTimer >= 0)
         {
             waitTimer -= Time.deltaTime;

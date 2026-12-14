@@ -161,7 +161,7 @@ MonoBehaviour:
   ultraInstinct: 0
   doom: 0
   health: 3
-  iFrames: 0.5
+  iFrames: -1
   hurtEffect: {fileID: 0}
   deathObjects: []
 --- !u!61 &3868218951141228476

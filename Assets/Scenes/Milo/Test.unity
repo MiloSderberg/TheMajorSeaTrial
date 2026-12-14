@@ -270,7 +270,7 @@ Transform:
   m_GameObject: {fileID: 26875646}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -20, y: 0, z: 0}
+  m_LocalPosition: {x: -12, y: 0, z: 0}
   m_LocalScale: {x: 2, y: 100, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1325,7 +1325,7 @@ MonoBehaviour:
     - {fileID: 1163183543}
     randSpawn: 1
     enemiesPer: 1
-    spawnRate: 10
+    spawnRate: 1
     spawnTimer: 0
   - enemy: {fileID: 5843732670511169916, guid: efb05787b3639cd41881654625bdb5ba, type: 3}
     spawnLocations:
@@ -1335,8 +1335,8 @@ MonoBehaviour:
     - {fileID: 1062482733}
     - {fileID: 1163183543}
     randSpawn: 1
-    enemiesPer: 1
-    spawnRate: 30
+    enemiesPer: 0
+    spawnRate: 60
     spawnTimer: 0
   - enemy: {fileID: 5843732670511169916, guid: 542862eab7602df4c9a69d87641420e5, type: 3}
     spawnLocations:
@@ -1346,8 +1346,8 @@ MonoBehaviour:
     - {fileID: 1062482733}
     - {fileID: 1163183543}
     randSpawn: 1
-    enemiesPer: 1
-    spawnRate: 15
+    enemiesPer: 0
+    spawnRate: 30
     spawnTimer: 0
   - enemy: {fileID: 5843732670511169916, guid: 36c088448f9f88a489a7ac31d1d341a9, type: 3}
     spawnLocations:
@@ -1358,7 +1358,7 @@ MonoBehaviour:
     - {fileID: 1163183543}
     randSpawn: 1
     enemiesPer: 1
-    spawnRate: 10
+    spawnRate: 20
     spawnTimer: 0
   - enemy: {fileID: 5843732670511169916, guid: 5ecff7a31a973774bb6befa4a6312bd7, type: 3}
     spawnLocations:
@@ -1368,8 +1368,8 @@ MonoBehaviour:
     - {fileID: 1062482733}
     - {fileID: 1163183543}
     randSpawn: 1
-    enemiesPer: 1
-    spawnRate: 60
+    enemiesPer: 0
+    spawnRate: 30
     spawnTimer: 0
   - enemy: {fileID: 5843732670511169916, guid: 0a9e0d5af9f9acf4f883f5e9e688a4fc, type: 3}
     spawnLocations:
@@ -1380,7 +1380,7 @@ MonoBehaviour:
     - {fileID: 1163183543}
     randSpawn: 1
     enemiesPer: 1
-    spawnRate: 2
+    spawnRate: 10
     spawnTimer: 0
   - enemy: {fileID: 337569337194447443, guid: a9eba716c43f68b46b31440300eb5e34, type: 3}
     spawnLocations:
@@ -1391,7 +1391,7 @@ MonoBehaviour:
     - {fileID: 1163183543}
     randSpawn: 1
     enemiesPer: 1
-    spawnRate: 30
+    spawnRate: 0.1
     spawnTimer: 0
 --- !u!1 &814742106
 GameObject:
@@ -1403,7 +1403,7 @@ GameObject:
   m_Component:
   - component: {fileID: 814742107}
   m_Layer: 0
-  m_Name: MissileSwarm
+  m_Name: SpecialFrom
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2926,135 +2926,6 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
---- !u!1 &2111399618
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2111399620}
-  - component: {fileID: 2111399619}
-  m_Layer: 0
-  m_Name: StormySea
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!82 &2111399619
-AudioSource:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2111399618}
-  m_Enabled: 1
-  serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 99e2ae976951bc942af55f24e5aa370e, type: 3}
-  m_PlayOnAwake: 1
-  m_Volume: 1
-  m_Pitch: 1
-  Loop: 1
-  Mute: 0
-  Spatialize: 0
-  SpatializePostEffects: 0
-  Priority: 128
-  DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
-  Pan2D: 0
-  rolloffMode: 0
-  BypassEffects: 0
-  BypassListenerEffects: 0
-  BypassReverbZones: 0
-  rolloffCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 1
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  panLevelCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  spreadCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  reverbZoneMixCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
---- !u!4 &2111399620
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2111399618}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.19276, y: 1.80619, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &3973424119553584375
 SpriteRenderer:
   serializedVersion: 3
@@ -3234,7 +3105,7 @@ MonoBehaviour:
     bullet: {fileID: 1028028367631107018, guid: b22bb7bee0cdc3244bc638b06066d928, type: 3}
     fireEffects:
     - {fileID: 7590542614611140676, guid: 48a678262b5e1774c95ab74ec6cfbebf, type: 3}
-    fireRate: 1
+    fireRate: 0.1
     fireTimer: 0
     responsiveness: 5
     bulletVelocity: 25
@@ -3445,9 +3316,9 @@ MonoBehaviour:
   laser: {fileID: 4920930104640801664, guid: 29fbcde48e3ed8843ae4cd469c379a18, type: 3}
   hitEffect: {fileID: 4072978298646892972, guid: baf0b92eaf26df3498b5971a309eba70, type: 3}
   preLaser: {fileID: 0}
-  fireFor: 25
+  fireFor: 10000
   beforeTime: 1
-  speed: 5
+  speed: 0.5
   thickness: 0.05
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
@@ -3469,6 +3340,5 @@ SceneRoots:
   - {fileID: 135708921}
   - {fileID: 1613948478}
   - {fileID: 1480276800}
-  - {fileID: 2111399620}
   - {fileID: 814742107}
   - {fileID: 264201418}

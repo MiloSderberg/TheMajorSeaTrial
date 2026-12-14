@@ -16,6 +16,10 @@ public class DoomLazer : SpecialAttacks
         {
             FireLaser();
         }
+        else
+        {
+            fireTimer -= Time.deltaTime;
+        }
     }
 
     public override void Fire()
@@ -36,6 +40,7 @@ public class DoomLazer : SpecialAttacks
         forTimer = fireFor;
         spawnedLaser = Instantiate(laser);
         spawnedHitEffect = Instantiate(hitEffect);
+        spawnedHitEffect.transform.position = LasPointer(speed * 100000);
     }
 
     void LasOff()
@@ -48,7 +53,7 @@ public class DoomLazer : SpecialAttacks
     void FireLaser()
     {
         forTimer -= Time.deltaTime;
-        Vector2 target = LasPointer();
+        Vector2 target = LasPointer(speed);
 
         if (target != Vector2.zero)
         {
@@ -67,12 +72,12 @@ public class DoomLazer : SpecialAttacks
         }
     }
 
-    Vector2 LasPointer()
+    Vector2 LasPointer(float s)
     {
         Vector2 target = GetTarget();
         if (target != Vector2.zero)
         {
-            Vector2 t = Vector2.Lerp(spawnedHitEffect.transform.position, target, speed * Time.deltaTime);
+            Vector2 t = Vector2.Lerp(spawnedHitEffect.transform.position, target, s * Time.deltaTime);
             return t;
         }
         return Vector2.zero;
